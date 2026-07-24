@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # 🌤 WeatherApp — Native iOS Application
 
 A native iOS weather application built with **UIKit** and **Swift**, demonstrating state-driven UI navigation, asynchronous networking, and device location permissions.
@@ -48,4 +47,3 @@ During development, special attention was given to **UIKit Lifecycle safety**:
 - **Telegram:** [@wnghmu](https://t.me/wnghmu)  
 - **GitHub:** [aleksandermazai](https://github.com/aleksandermazai)  
 - **Email:** mazday747@gmail.com
-EOF
