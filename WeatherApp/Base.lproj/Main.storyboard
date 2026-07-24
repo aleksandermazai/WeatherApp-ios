@@ -1,24 +1,230 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24765" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="bRf-JY-SBB">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24743"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
-        <scene sceneID="tne-QT-ifu">
+        <!--Navigation Controller-->
+        <scene sceneID="xPJ-h9-nSb">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
-                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
-                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
-                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
-                    </view>
-                </viewController>
-                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+                <navigationController id="bRf-JY-SBB" customClass="NavigationController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="PhU-Xv-ojd">
+                        <rect key="frame" x="0.0" y="118" width="393" height="54"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dG5-26-RNg" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="-650" y="107"/>
+        </scene>
+        <!--Weather View Controller-->
+        <scene sceneID="4Xj-xw-4d3">
+            <objects>
+                <viewController storyboardIdentifier="WeatherViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="aJi-dw-o1o" customClass="WeatherViewController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Fzb-Rn-Aeu">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Weather" translatesAutoresizingMaskIntoConstraints="NO" id="gCt-8V-F6V">
+                                <rect key="frame" x="134.66666666666666" y="198" width="123.99999999999997" height="110"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" relation="lessThanOrEqual" constant="124" id="5Bc-rl-vlP"/>
+                                    <constraint firstAttribute="height" relation="lessThanOrEqual" constant="110" id="78d-UU-4Eg"/>
+                                    <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="124" id="fQx-vI-8Kg"/>
+                                    <constraint firstAttribute="width" constant="124" id="npo-9t-hT5"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Location" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fyD-pk-Lbm">
+                                <rect key="frame" x="20" y="340" width="353" height="29"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="24"/>
+                                <color key="textColor" name="Central text"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="XX°" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hfc-3c-cSg">
+                                <rect key="frame" x="20" y="385" width="353" height="84"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="84" id="hTe-PG-Dz8"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" weight="medium" pointSize="70"/>
+                                <color key="textColor" name="Central text"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" misplaced="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="u7g-ln-P3f">
+                                <rect key="frame" x="16" y="649" width="361" height="60"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="60" id="xJn-GE-QzU"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Update">
+                                    <backgroundConfiguration key="background" cornerRadius="33">
+                                        <color key="backgroundColor" name="Button background"/>
+                                    </backgroundConfiguration>
+                                    <fontDescription key="titleFontDescription" type="system" weight="medium" pointSize="18"/>
+                                    <color key="baseForegroundColor" name="Button text"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="didTapRefreshButton:" destination="aJi-dw-o1o" eventType="touchUpInside" id="bHj-6A-gQY"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="eBO-lX-Wqs"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="u7g-ln-P3f" firstAttribute="leading" secondItem="eBO-lX-Wqs" secondAttribute="leading" constant="16" id="45F-3Y-Hdb"/>
+                            <constraint firstItem="hfc-3c-cSg" firstAttribute="leading" secondItem="eBO-lX-Wqs" secondAttribute="leading" constant="20" id="8KZ-Gz-Jwa"/>
+                            <constraint firstItem="gCt-8V-F6V" firstAttribute="centerX" secondItem="Fzb-Rn-Aeu" secondAttribute="centerX" id="8pf-U2-C6o"/>
+                            <constraint firstItem="hfc-3c-cSg" firstAttribute="top" secondItem="fyD-pk-Lbm" secondAttribute="bottom" constant="16" id="B0V-Hv-anu"/>
+                            <constraint firstItem="u7g-ln-P3f" firstAttribute="bottom" secondItem="eBO-lX-Wqs" secondAttribute="bottom" constant="20" id="BsG-ii-FGd"/>
+                            <constraint firstItem="eBO-lX-Wqs" firstAttribute="bottom" secondItem="u7g-ln-P3f" secondAttribute="bottom" constant="20" id="D7o-As-KxH"/>
+                            <constraint firstItem="eBO-lX-Wqs" firstAttribute="trailing" secondItem="fyD-pk-Lbm" secondAttribute="trailing" constant="20" id="ECj-Y6-19K"/>
+                            <constraint firstItem="gCt-8V-F6V" firstAttribute="top" secondItem="eBO-lX-Wqs" secondAttribute="top" constant="80" id="N9v-nR-c5a"/>
+                            <constraint firstItem="eBO-lX-Wqs" firstAttribute="trailing" secondItem="u7g-ln-P3f" secondAttribute="trailing" constant="16" id="YIY-qj-wO5"/>
+                            <constraint firstItem="eBO-lX-Wqs" firstAttribute="trailing" secondItem="hfc-3c-cSg" secondAttribute="trailing" constant="125" id="YdC-BW-Efc"/>
+                            <constraint firstItem="fyD-pk-Lbm" firstAttribute="top" secondItem="gCt-8V-F6V" secondAttribute="bottom" constant="32" id="avV-fP-BVY"/>
+                            <constraint firstItem="fyD-pk-Lbm" firstAttribute="leading" secondItem="eBO-lX-Wqs" secondAttribute="leading" constant="20" id="bct-im-3ll"/>
+                            <constraint firstItem="gCt-8V-F6V" firstAttribute="top" secondItem="eBO-lX-Wqs" secondAttribute="top" constant="80" id="bpQ-Ye-yR3"/>
+                            <constraint firstItem="hfc-3c-cSg" firstAttribute="centerX" secondItem="Fzb-Rn-Aeu" secondAttribute="centerX" id="iW6-o5-hVe"/>
+                            <constraint firstItem="gCt-8V-F6V" firstAttribute="top" secondItem="eBO-lX-Wqs" secondAttribute="top" constant="80" id="nri-JO-UAh"/>
+                            <constraint firstItem="eBO-lX-Wqs" firstAttribute="trailing" secondItem="hfc-3c-cSg" secondAttribute="trailing" constant="20" id="tCh-Id-qJv"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="locationLabel" destination="fyD-pk-Lbm" id="GtI-N0-Xwp"/>
+                        <outlet property="temperatureLabel" destination="hfc-3c-cSg" id="71I-5g-LGj"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="IiE-nK-zcf" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="125.95419847328243" y="105.63380281690141"/>
+        </scene>
+        <!--Process View Controller-->
+        <scene sceneID="LrI-l0-Ak2">
+            <objects>
+                <viewController storyboardIdentifier="ProcessViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="ppm-ug-F3H" customClass="ProcessViewController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="qax-YO-6Ch">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" animating="YES" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="tby-jf-2VF">
+                                <rect key="frame" x="178" y="407.66666666666669" width="37" height="37"/>
+                            </activityIndicatorView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Massage" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="u8i-0K-ott">
+                                <rect key="frame" x="16" y="454.66666666666669" width="361" height="20.333333333333314"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="s2M-mS-9Z9"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="u8i-0K-ott" firstAttribute="top" secondItem="tby-jf-2VF" secondAttribute="bottom" constant="10" id="3Rq-uL-ZeM"/>
+                            <constraint firstItem="u8i-0K-ott" firstAttribute="top" secondItem="tby-jf-2VF" secondAttribute="bottom" constant="10" id="6FC-4m-DK1"/>
+                            <constraint firstItem="u8i-0K-ott" firstAttribute="leading" secondItem="s2M-mS-9Z9" secondAttribute="leading" constant="16" id="O0D-m8-DGT"/>
+                            <constraint firstItem="s2M-mS-9Z9" firstAttribute="trailing" secondItem="u8i-0K-ott" secondAttribute="trailing" constant="16" id="Ufr-J0-oz4"/>
+                            <constraint firstItem="tby-jf-2VF" firstAttribute="centerY" secondItem="qax-YO-6Ch" secondAttribute="centerY" id="i5l-cW-qtf"/>
+                            <constraint firstItem="tby-jf-2VF" firstAttribute="centerX" secondItem="qax-YO-6Ch" secondAttribute="centerX" id="wLh-c0-0f1"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="messageLabel" destination="u8i-0K-ott" id="R6t-bf-rsL"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="NJk-CD-fSP" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="901.52671755725191" y="106.33802816901409"/>
+        </scene>
+        <!--Error View Controller-->
+        <scene sceneID="m5m-Es-W9C">
+            <objects>
+                <viewController storyboardIdentifier="ErrorViewController" useStoryboardIdentifierAsRestorationIdentifier="YES" id="jtm-dT-Qo3" customClass="ErrorViewController" customModule="WeatherApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="Kor-cf-eo5">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0DO-jY-bGB">
+                                <rect key="frame" x="24" y="381.66666666666669" width="345" height="89"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Message" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="J23-zZ-piS">
+                                        <rect key="frame" x="0.0" y="0.0" width="345" height="89"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <color key="textColor" name="Central text"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" name="Label background"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="89" id="9z5-Ve-545"/>
+                                    <constraint firstItem="J23-zZ-piS" firstAttribute="top" secondItem="0DO-jY-bGB" secondAttribute="top" id="Cjw-D7-t1m"/>
+                                    <constraint firstAttribute="trailing" secondItem="J23-zZ-piS" secondAttribute="trailing" id="HrG-9Q-Cy0"/>
+                                    <constraint firstItem="J23-zZ-piS" firstAttribute="leading" secondItem="0DO-jY-bGB" secondAttribute="leading" id="lkM-kO-oHM"/>
+                                    <constraint firstAttribute="bottom" secondItem="J23-zZ-piS" secondAttribute="bottom" id="upz-4N-r2M"/>
+                                </constraints>
+                                <userDefinedRuntimeAttributes>
+                                    <userDefinedRuntimeAttribute type="number" keyPath="layer.cornerRadius">
+                                        <integer key="value" value="33"/>
+                                    </userDefinedRuntimeAttribute>
+                                </userDefinedRuntimeAttributes>
+                            </view>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bg5-Ko-a3X">
+                                <rect key="frame" x="16" y="772" width="361" height="60"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="60" id="ck4-bM-QS7"/>
+                                </constraints>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Settings">
+                                    <backgroundConfiguration key="background" cornerRadius="33">
+                                        <color key="backgroundColor" name="Button background"/>
+                                    </backgroundConfiguration>
+                                    <color key="baseForegroundColor" name="Button text"/>
+                                </buttonConfiguration>
+                                <connections>
+                                    <action selector="didTapOpenSettingsButton:" destination="jtm-dT-Qo3" eventType="touchUpInside" id="sp0-dI-JMU"/>
+                                </connections>
+                            </button>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="AvJ-NP-SwP"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="bg5-Ko-a3X" secondAttribute="bottom" constant="20" id="AZM-ia-XCS"/>
+                            <constraint firstItem="0DO-jY-bGB" firstAttribute="leading" secondItem="AvJ-NP-SwP" secondAttribute="leading" constant="24" id="Ds4-Up-iYC"/>
+                            <constraint firstItem="0DO-jY-bGB" firstAttribute="centerY" secondItem="Kor-cf-eo5" secondAttribute="centerY" id="EjO-rx-7Gd"/>
+                            <constraint firstItem="AvJ-NP-SwP" firstAttribute="trailing" secondItem="bg5-Ko-a3X" secondAttribute="trailing" constant="16" id="I2f-zG-lqV"/>
+                            <constraint firstItem="AvJ-NP-SwP" firstAttribute="trailing" secondItem="0DO-jY-bGB" secondAttribute="trailing" constant="24" id="hiO-2I-I6J"/>
+                            <constraint firstItem="bg5-Ko-a3X" firstAttribute="leading" secondItem="AvJ-NP-SwP" secondAttribute="leading" constant="16" id="ho2-2O-zcg"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="actionButton" destination="bg5-Ko-a3X" id="xfY-cv-Fki"/>
+                        <outlet property="messageLabel" destination="J23-zZ-piS" id="YHf-8l-RI2"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="e5D-ZD-czD" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1692" y="106"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="Weather" width="124" height="110"/>
+        <namedColor name="Button background">
+            <color red="0.14499999582767487" green="0.3880000114440918" blue="0.92199999094009399" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Button text">
+            <color red="0.97647058823529409" green="0.98039215686274506" blue="0.98431372549019602" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Central text">
+            <color red="0.17299999296665192" green="0.17299999296665192" blue="0.17299999296665192" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+        </namedColor>
+        <namedColor name="Label background">
+            <color red="0.97299998998641968" green="0.97299998998641968" blue="0.97299998998641968" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
 </document>

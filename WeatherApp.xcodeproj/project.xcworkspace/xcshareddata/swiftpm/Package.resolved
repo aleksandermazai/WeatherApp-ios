@@ -1,0 +1,23 @@
+{
+  "originHash" : "d72563d1e0b3a005f39ec058301f162036fd6c377893c49c17684bd0543650b8",
+  "pins" : [
+    {
+      "identity" : "alamofire",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Alamofire/Alamofire.git",
+      "state" : {
+        "revision" : "7595cbcf59809f9977c5f6378500de2ad73b7ddb",
+        "version" : "5.12.0"
+      }
+    },
+    {
+      "identity" : "swiftlocation",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/malcommac/SwiftLocation.git",
+      "state" : {
+        "revision" : "64620973d0c19043845e82eac9ac1c1442537ce1"
+      }
+    }
+  ],
+  "version" : 3
+}

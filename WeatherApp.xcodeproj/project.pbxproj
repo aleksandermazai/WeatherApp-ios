@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1F8E769F3013FDB100A6E8AE /* SwiftLocation in Frameworks */ = {isa = PBXBuildFile; productRef = 1F8E769E3013FDB100A6E8AE /* SwiftLocation */; };
+		1F8E76A23013FEB200A6E8AE /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 1F8E76A13013FEB200A6E8AE /* Alamofire */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		1FA649F8300E768E00306FC8 /* WeatherApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +41,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1F8E769F3013FDB100A6E8AE /* SwiftLocation in Frameworks */,
+				1F8E76A23013FEB200A6E8AE /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +85,8 @@
 			);
 			name = WeatherApp;
 			packageProductDependencies = (
+				1F8E769E3013FDB100A6E8AE /* SwiftLocation */,
+				1F8E76A13013FEB200A6E8AE /* Alamofire */,
 			);
 			productName = WeatherApp;
 			productReference = 1FA649F8300E768E00306FC8 /* WeatherApp.app */;
@@ -107,6 +116,10 @@
 			);
 			mainGroup = 1FA649EF300E768E00306FC8;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				1F8E769D3013FDB100A6E8AE /* XCRemoteSwiftPackageReference "SwiftLocation" */,
+				1F8E76A03013FEB200A6E8AE /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 1FA649F9300E768E00306FC8 /* Products */;
 			projectDirPath = "";
@@ -145,8 +158,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XJ5WGWK8MZ;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WeatherApp/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Приложение будет использовать ваше местоположение для получения данных о погоде.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -157,7 +172,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = d.WeatherApp;
+				PRODUCT_BUNDLE_IDENTIFIER = d.WeatherAppSAUNTRES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -176,8 +191,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XJ5WGWK8MZ;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = WeatherApp/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Приложение будет использовать ваше местоположение для получения данных о погоде.";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -188,7 +205,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = d.WeatherApp;
+				PRODUCT_BUNDLE_IDENTIFIER = d.WeatherAppSAUNTRES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -341,6 +358,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		1F8E769D3013FDB100A6E8AE /* XCRemoteSwiftPackageReference "SwiftLocation" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/malcommac/SwiftLocation.git";
+			requirement = {
+				kind = revision;
+				revision = 64620973d0c19043845e82eac9ac1c1442537ce1;
+			};
+		};
+		1F8E76A03013FEB200A6E8AE /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		1F8E769E3013FDB100A6E8AE /* SwiftLocation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F8E769D3013FDB100A6E8AE /* XCRemoteSwiftPackageReference "SwiftLocation" */;
+			productName = SwiftLocation;
+		};
+		1F8E76A13013FEB200A6E8AE /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1F8E76A03013FEB200A6E8AE /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1FA649F0300E768E00306FC8 /* Project object */;
 }
